@@ -1,5 +1,5 @@
 ﻿#****************************************************************************************************************************************************
-# Software...: Empacotador & Desempacotador v1.0
+# Software...: Empacotador & Desempacotador Intune Win32app
 # Instalador.: Definir depois
 # Responsável: FABRICIO Viana RIBEIRO
 # Data.......: 13/10/2025
@@ -84,3 +84,4 @@ $btnSelectSetup.Add_Click({
 
 $form.Add_Shown({$form.Activate()})
 [void]$form.ShowDialog()
+
